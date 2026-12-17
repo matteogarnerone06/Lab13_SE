@@ -3,4 +3,4 @@ host=localhost
 user=root
 password=
 database=genes_small
-port=3309
+port=3306
